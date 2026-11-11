@@ -1,0 +1,65 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./ldsc.py \
+--out risk_tolerance_x_age_first_birth \
+--rg risk_tolerance.sumstats.gz,age_first_birth.sumstats.gz \
+--ref-ld-chr eur_w_ld_chr/ \
+--w-ld-chr eur_w_ld_chr/ 
+
+Beginning analysis at Wed Nov  4 11:33:12 2026
+Reading summary statistics from risk_tolerance.sumstats.gz ...
+Read summary statistics for 1201164 SNPs.
+Reading reference panel LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read reference panel LD Scores for 1290028 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read regression weight LD Scores for 1290028 SNPs.
+After merging with reference panel LD, 1178082 SNPs remain.
+After merging with regression SNP LD, 1178082 SNPs remain.
+Computing rg for phenotype 2/2
+Reading summary statistics from age_first_birth.sumstats.gz ...
+Read summary statistics for 1217311 SNPs.
+After merging with summary statistics, 1178082 SNPs remain.
+1061171 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Observed scale h2: 0.052 (0.0023)
+Lambda GC: 1.3754
+Mean Chi^2: 1.4785
+Intercept: 1.0042 (0.0093)
+Ratio: 0.0087 (0.0195)
+
+Heritability of phenotype 2/2
+-----------------------------
+Total Observed scale h2: 0.0555 (0.0031)
+Lambda GC: 1.1876
+Mean Chi^2: 1.2234
+Intercept: 0.9517 (0.0077)
+Ratio < 0 (usually indicates GC correction).
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: -0.0118 (0.0018)
+Mean z1*z2: -0.0817
+Intercept: 0.0022 (0.0056)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: -0.2206 (0.0305)
+Z-score: -7.2293
+P: 4.8562e-13
+
+
+Summary of Genetic Correlation Results
+                        p1                          p2      rg     se       z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
+risk_tolerance.sumstats.gz age_first_birth.sumstats.gz -0.2206 0.0305 -7.2293 0.0000  0.0555     0.0031  0.9517     0.0077    0.0022       0.0056
+
+Analysis finished at Wed Nov  4 11:33:25 2026
+Total time elapsed: 12.7s
