@@ -19,7 +19,7 @@ uncompressed, in this directory:
 1. `check_data.sh` – checks that the three files are present and identical
    (SHA-256) to those analyzed in the article.
 2. `setup_ldsc.sh` – clones LDSC (Python 3 port, `CBIIT/ldsc`, branch
-   `ldsc39`), creates the `ldsc39` conda environment (Python 3.9) and
+   `ldsc39`, pinned to commit `6c67395`), creates the `ldsc39` conda environment (Python 3.9) and
    downloads the HapMap3 SNP list and the European 1000 Genomes LD scores
    from Zenodo (records 7773502 and 8182036).
 3. `munge_sumstats.sh` – runs `munge_sumstats.py` on each file.

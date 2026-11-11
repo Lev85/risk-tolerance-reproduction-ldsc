@@ -1,8 +1,12 @@
 #!/bin/bash
 set -e
 
-# Clona el sucesor oficial en Python 3 de LDSC (CBIIT/ldsc), si no existe ya
+# Clona la adaptación a Python 3 de LDSC (CBIIT/ldsc, rama ldsc39), si no existe ya,
+# y la fija en el commit exacto usado en el artículo (LDSC 3.0.1, 2026-01-16),
+# para que futuros cambios en la rama no alteren los resultados.
+LDSC_COMMIT=6c673952cee74bd5c57aef1555a03b1c015399a0
 [ -d ldsc ] || git clone -b ldsc39 https://github.com/CBIIT/ldsc.git
+git -C ldsc checkout -q "$LDSC_COMMIT"
 
 # Crea un entorno conda dedicado con Python 3.9, si no existe ya
 # Nota: no se usa requirements.txt porque fija versiones de 2017
