@@ -12,54 +12,54 @@ Call:
 --ref-ld-chr eur_w_ld_chr/ \
 --w-ld-chr eur_w_ld_chr/ 
 
-Beginning analysis at Wed Nov  4 11:32:57 2026
+Beginning analysis at Fri Nov 13 18:12:06 2026
 Reading summary statistics from risk_tolerance.sumstats.gz ...
-Read summary statistics for 1201164 SNPs.
+Read summary statistics for 1192874 SNPs.
 Reading reference panel LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
 Read reference panel LD Scores for 1290028 SNPs.
 Removing partitioned LD Scores with zero variance.
 Reading regression weight LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
 Read regression weight LD Scores for 1290028 SNPs.
-After merging with reference panel LD, 1178082 SNPs remain.
-After merging with regression SNP LD, 1178082 SNPs remain.
+After merging with reference panel LD, 1177063 SNPs remain.
+After merging with regression SNP LD, 1177063 SNPs remain.
 Computing rg for phenotype 2/2
 Reading summary statistics from number_children.sumstats.gz ...
 Read summary statistics for 1217311 SNPs.
-After merging with summary statistics, 1178082 SNPs remain.
-1061198 SNPs with valid alleles.
+After merging with summary statistics, 1177063 SNPs remain.
+1047581 SNPs with valid alleles.
 
 Heritability of phenotype 1
 ---------------------------
 Total Observed scale h2: 0.052 (0.0023)
-Lambda GC: 1.3754
-Mean Chi^2: 1.4785
-Intercept: 1.0042 (0.0093)
-Ratio: 0.0088 (0.0195)
+Lambda GC: 1.3824
+Mean Chi^2: 1.4832
+Intercept: 1.0055 (0.0097)
+Ratio: 0.0115 (0.0201)
 
 Heritability of phenotype 2/2
 -----------------------------
-Total Observed scale h2: 0.0239 (0.0017)
+Total Observed scale h2: 0.0244 (0.0017)
 Lambda GC: 1.1082
-Mean Chi^2: 1.1279
-Intercept: 0.9693 (0.0071)
+Mean Chi^2: 1.1295
+Intercept: 0.9667 (0.0071)
 Ratio < 0 (usually indicates GC correction).
 
 Genetic Covariance
 ------------------
-Total Observed scale gencov: 0.0107 (0.0015)
-Mean z1*z2: 0.0848
-Intercept: 0.0012 (0.0058)
+Total Observed scale gencov: 0.0106 (0.0015)
+Mean z1*z2: 0.0855
+Intercept: 0.0018 (0.006)
 
 Genetic Correlation
 -------------------
-Genetic Correlation: 0.3038 (0.0403)
-Z-score: 7.5449
-P: 4.5259e-14
+Genetic Correlation: 0.2986 (0.0397)
+Z-score: 7.5292
+P: 5.107e-14
 
 
 Summary of Genetic Correlation Results
                         p1                          p2     rg     se      z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
-risk_tolerance.sumstats.gz number_children.sumstats.gz 0.3038 0.0403 7.5449 0.0000  0.0239     0.0017  0.9693     0.0071    0.0012       0.0058
+risk_tolerance.sumstats.gz number_children.sumstats.gz 0.2986 0.0397 7.5292 0.0000  0.0244     0.0017  0.9667     0.0071    0.0018       0.0060
 
-Analysis finished at Wed Nov  4 11:33:09 2026
-Total time elapsed: 12.71s
+Analysis finished at Fri Nov 13 18:12:19 2026
+Total time elapsed: 12.84s

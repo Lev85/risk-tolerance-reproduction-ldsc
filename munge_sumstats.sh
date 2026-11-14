@@ -6,6 +6,7 @@ set -e
 conda run -n ldsc39 python ldsc/munge_sumstats.py \
   --sumstats RISK_GWAS_MA_UKBreplication.txt \
   --snp MarkerName --a1 A1 --a2 A2 --p Pval \
+  --frq EAF_A1 \
   --signed-sumstats Beta,0 \
   --N 466571 \
   --merge-alleles w_hm3.snplist \
@@ -16,6 +17,7 @@ conda run -n ldsc39 python ldsc/munge_sumstats.py \
 conda run -n ldsc39 python ldsc/munge_sumstats.py \
   --sumstats NumberChildrenEverBorn_Pooled.txt \
   --snp SNPID --a1 A1 --a2 A2 --p Pvalue \
+  --frq Freq_HapMap \
   --signed-sumstats Zscore,0 \
   --N 343072 \
   --merge-alleles w_hm3.snplist \
@@ -26,6 +28,7 @@ conda run -n ldsc39 python ldsc/munge_sumstats.py \
 conda run -n ldsc39 python ldsc/munge_sumstats.py \
   --sumstats AgeFirstBirth_Pooled.txt \
   --snp SNPID --a1 A1 --a2 A2 --p Pvalue \
+  --frq Freq_HapMap \
   --signed-sumstats Zscore,0 \
   --N 251151 \
   --merge-alleles w_hm3.snplist \

@@ -7,7 +7,7 @@
 *********************************************************************
 Call: 
 ./munge_sumstats.py \
---sumstats /content/NumberChildrenEverBorn_Pooled.txt \
+--sumstats NumberChildrenEverBorn_Pooled.txt \
 --N 343072.0 \
 --out number_children \
 --merge-alleles w_hm3.snplist \
@@ -15,37 +15,39 @@ Call:
 --a1 A1 \
 --a2 A2 \
 --p Pvalue \
+--frq Freq_HapMap \
 --signed-sumstats Zscore,0 
 
 Interpreting column names as follows:
 SNPID:	Variant ID (e.g., rs number)
 A1:	Allele 1, interpreted as ref allele for signed sumstat.
 A2:	Allele 2, interpreted as non-ref allele for signed sumstat.
+Freq_HapMap:	Allele frequency
 Zscore:	Directional summary statistic as specified by --signed-sumstats.
 Pvalue:	p-Value
 
 Reading list of SNPs for allele merge from w_hm3.snplist
 Read 1217311 SNPs for allele merge.
-Reading sumstats from /content/NumberChildrenEverBorn_Pooled.txt into memory 5000000 SNPs at a time.
+Reading sumstats from NumberChildrenEverBorn_Pooled.txt into memory 5000000 SNPs at a time.
 Read 2474037 SNPs from --sumstats file.
 Removed 1393975 SNPs not in --merge-alleles.
 Removed 3 SNPs with missing values.
 Removed 0 SNPs with INFO <= 0.9.
-Removed 0 SNPs with MAF <= 0.01.
+Removed 21035 SNPs with MAF <= 0.01.
 Removed 0 SNPs with out-of-bounds p-values.
 Removed 0 variants that were not SNPs or were strand-ambiguous.
-1080059 SNPs remain.
-Removed 0 SNPs with duplicated rs numbers (1080059 SNPs remain).
+1059024 SNPs remain.
+Removed 0 SNPs with duplicated rs numbers (1059024 SNPs remain).
 Using N = 343072.0
 Median value of SIGNED_SUMSTATS was 0.001, which seems sensible.
-Removed 0 SNPs whose alleles did not match --merge-alleles (1080059 SNPs remain).
-Writing summary statistics for 1217311 SNPs (1080059 with nonmissing beta) to number_children.sumstats.gz.
+Removed 0 SNPs whose alleles did not match --merge-alleles (1059024 SNPs remain).
+Writing summary statistics for 1217311 SNPs (1059024 with nonmissing beta) to number_children.sumstats.gz.
 
 Metadata:
-Mean chi^2 = 1.127
-Lambda GC = 1.107
+Mean chi^2 = 1.129
+Lambda GC = 1.109
 Max chi^2 = 29.712
 1 Genome-wide significant SNPs (some may have been removed by filtering).
 
-Conversion finished at Wed Nov  4 11:32:05 2026
-Total time elapsed: 26.25s
+Conversion finished at Fri Nov 13 18:11:32 2026
+Total time elapsed: 27.29s
