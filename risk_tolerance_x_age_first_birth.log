@@ -12,7 +12,7 @@ Call:
 --ref-ld-chr eur_w_ld_chr/ \
 --w-ld-chr eur_w_ld_chr/ 
 
-Beginning analysis at Fri Nov 13 18:12:22 2026
+Beginning analysis at Sun Nov 22 12:08:08 2026
 Reading summary statistics from risk_tolerance.sumstats.gz ...
 Read summary statistics for 1192874 SNPs.
 Reading reference panel LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
@@ -61,5 +61,5 @@ Summary of Genetic Correlation Results
                         p1                          p2      rg     se       z      p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
 risk_tolerance.sumstats.gz age_first_birth.sumstats.gz -0.2187 0.0304 -7.2012 0.0000  0.0553     0.0031  0.9528     0.0079    0.0012       0.0055
 
-Analysis finished at Fri Nov 13 18:12:35 2026
-Total time elapsed: 12.94s
+Analysis finished at Sun Nov 22 12:08:21 2026
+Total time elapsed: 13.25s

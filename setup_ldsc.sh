@@ -15,13 +15,12 @@ git -C ldsc checkout -q "$LDSC_COMMIT"
 conda env list | grep -q ldsc39 || conda create -y --name ldsc39 python=3.9
 conda run -n ldsc39 pip install numpy pandas scipy bitarray
 
-# Descarga los LD scores de referencia (población europea, 1000 Genomes)
+# Descarga los LD scores de referencia (población europea, 1000 Genomes).
+# El mismo paquete incluye eur_w_ld_chr/w_hm3.snplist (la lista de HapMap3 que usa
+# munge_sumstats.py), así que no hace falta descargarla por separado.
 # Nota: los enlaces originales de data.broadinstitute.org ya no funcionan
 # (devuelven 404 tras redirigir); se usa el mirror en Zenodo en su lugar.
 # Sin -q, para que un fallo de descarga se vea en el log en vez de morir en silencio.
 [ -d eur_w_ld_chr ] || { wget https://zenodo.org/records/8182036/files/eur_w_ld_chr.tar.gz?download=1 -O eur_w_ld_chr.tar.gz && tar -xzf eur_w_ld_chr.tar.gz; }
-
-# Descarga la lista de SNPs de HapMap3 (usada por munge_sumstats.py)
-[ -f w_hm3.snplist ] || { wget https://zenodo.org/records/7773502/files/w_hm3.snplist.gz?download=1 -O w_hm3.snplist.gz && gunzip w_hm3.snplist.gz; }
 
 echo "Instalación de ldsc completa."

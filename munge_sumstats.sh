@@ -9,7 +9,7 @@ conda run -n ldsc39 python ldsc/munge_sumstats.py \
   --frq EAF_A1 \
   --signed-sumstats Beta,0 \
   --N 466571 \
-  --merge-alleles w_hm3.snplist \
+  --merge-alleles eur_w_ld_chr/w_hm3.snplist \
   --out risk_tolerance
 
 # Limpia (munge) el archivo de número de hijos (Barban et al. 2016)
@@ -20,7 +20,7 @@ conda run -n ldsc39 python ldsc/munge_sumstats.py \
   --frq Freq_HapMap \
   --signed-sumstats Zscore,0 \
   --N 343072 \
-  --merge-alleles w_hm3.snplist \
+  --merge-alleles eur_w_ld_chr/w_hm3.snplist \
   --out number_children
 
 # Limpia (munge) el archivo de edad al primer hijo (Barban et al. 2016)
@@ -31,7 +31,7 @@ conda run -n ldsc39 python ldsc/munge_sumstats.py \
   --frq Freq_HapMap \
   --signed-sumstats Zscore,0 \
   --N 251151 \
-  --merge-alleles w_hm3.snplist \
+  --merge-alleles eur_w_ld_chr/w_hm3.snplist \
   --out age_first_birth
 
 echo "Munge completo para los tres archivos."

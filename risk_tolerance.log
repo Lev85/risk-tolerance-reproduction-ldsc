@@ -10,7 +10,7 @@ Call:
 --sumstats RISK_GWAS_MA_UKBreplication.txt \
 --N 466571.0 \
 --out risk_tolerance \
---merge-alleles w_hm3.snplist \
+--merge-alleles eur_w_ld_chr/w_hm3.snplist \
 --snp MarkerName \
 --a1 A1 \
 --a2 A2 \
@@ -26,7 +26,7 @@ EAF_A1:	Allele frequency
 Beta:	Directional summary statistic as specified by --signed-sumstats.
 Pval:	p-Value
 
-Reading list of SNPs for allele merge from w_hm3.snplist
+Reading list of SNPs for allele merge from eur_w_ld_chr/w_hm3.snplist
 Read 1217311 SNPs for allele merge.
 Reading sumstats from RISK_GWAS_MA_UKBreplication.txt into memory 5000000 SNPs at a time.
 Read 11514381 SNPs from --sumstats file.
@@ -49,5 +49,5 @@ Lambda GC = 1.377
 Max chi^2 = 129.84
 345 Genome-wide significant SNPs (some may have been removed by filtering).
 
-Conversion finished at Fri Nov 13 18:11:02 2026
-Total time elapsed: 44.98s
+Conversion finished at Sun Nov 22 12:06:46 2026
+Total time elapsed: 46.19s

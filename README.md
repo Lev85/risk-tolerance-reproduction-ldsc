@@ -20,8 +20,9 @@ uncompressed, in this directory:
    (SHA-256) to those analyzed in the article.
 2. `setup_ldsc.sh` – clones LDSC (Python 3 port, `CBIIT/ldsc`, branch
    `ldsc39`, pinned to commit `6c67395`), creates the `ldsc39` conda environment (Python 3.9) and
-   downloads the HapMap3 SNP list and the European 1000 Genomes LD scores
-   from Zenodo (records 7773502 and 8182036).
+   downloads the European 1000 Genomes LD scores from Zenodo (record 8182036);
+   the same archive includes the HapMap3 SNP list (`eur_w_ld_chr/w_hm3.snplist`)
+   used by `munge_sumstats.py`.
 3. `munge_sumstats.sh` – runs `munge_sumstats.py` on each file.
 4. `run_genetic_correlation.sh` – runs `ldsc.py --rg` for each trait pair.
 
