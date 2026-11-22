@@ -26,6 +26,4 @@ uncompressed, in this directory:
 3. `munge_sumstats.sh` – runs `munge_sumstats.py` on each file.
 4. `run_genetic_correlation.sh` – runs `ldsc.py --rg` for each trait pair.
 
-The `.log` files are the LDSC outputs behind the results in the article
-(the munge logs show `/content/` input paths because the original run was
-done on Google Colab).
+The `.log` files are the LDSC outputs behind the results in the article.
