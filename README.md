@@ -27,3 +27,27 @@ uncompressed, in this directory:
 4. `run_genetic_correlation.sh` – runs `ldsc.py --rg` for each trait pair.
 
 The `.log` files are the LDSC outputs behind the results in the article.
+
+## Figures
+
+The two figures of the article are produced by two Python scripts, run in a
+separate conda environment (the article used Python 3.11.18, matplotlib
+3.11.2 and NumPy 2.4.6):
+
+```bash
+conda create -y -n figs python=3.11 matplotlib
+conda run -n figs python make_ldsc_plot.py OUTPUT_DIR    # Figure 1
+conda run -n figs python make_forest_plot.py OUTPUT_DIR  # Figure 2
+```
+
+- `make_ldsc_plot.py` – binned LD Score regression for each trait: mean
+  chi-squared statistic in 50 equal-sized bins of SNPs ordered by LD score,
+  with the LDSC fit. It needs the `.sumstats.gz` files from step 3 and the
+  LD scores from step 2, and reads the fitted intercepts and heritabilities
+  from the logs of step 4. Only bin means are written to the figure.
+- `make_forest_plot.py` – forest plot of the two genetic correlations,
+  read from the logs of step 4, next to previously published estimates
+  (Karlsson Linnér et al., 2019, Supplementary Table 9; Mills et al., 2021,
+  Supplementary Table 11).
+
+Each script writes an English and a Spanish version of its figure as PDF.
