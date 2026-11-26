@@ -51,3 +51,10 @@ conda run -n figs python make_forest_plot.py OUTPUT_DIR  # Figure 2
   Supplementary Table 11).
 
 Each script writes an English and a Spanish version of its figure as PDF.
+
+## License
+
+The code in this repository is released under the MIT License (see
+`LICENSE`). The license does not cover the GWAS summary statistics, which are
+subject to the SSGAC terms of use, nor LDSC, which is downloaded by
+`setup_ldsc.sh` and distributed under its own license (GPL-3.0).
