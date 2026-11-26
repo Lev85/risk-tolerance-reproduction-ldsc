@@ -1,6 +1,7 @@
 """Forest plot of genetic correlations with risk tolerance (Figure 2 of the article, Discussion).
 
-Our two estimates are read from the logs written by run_genetic_correlation.sh,
+Our estimates are read from the logs written by run_genetic_correlation.sh
+(sexes combined) and run_sex_specific.sh (by sex),
 so the figure always matches the LDSC output. The previously published
 estimates and their standard errors are taken from the supplementary tables of
 the source articles (see LITERATURE below).
@@ -32,6 +33,11 @@ OURS = [
     # key, log file
     ("neb", "risk_tolerance_x_number_children.log"),
     ("afb", "risk_tolerance_x_age_first_birth.log"),
+    # Sex-specific analysis (run_sex_specific.sh).
+    ("neb_f", "risk_tolerance_x_number_children_female.log"),
+    ("neb_m", "risk_tolerance_x_number_children_male.log"),
+    ("afb_f", "risk_tolerance_x_age_first_birth_female.log"),
+    ("afb_m", "risk_tolerance_x_age_first_birth_male.log"),
 ]
 
 # Published estimates: key, rg, SE.
@@ -39,8 +45,8 @@ OURS = [
 # Mills et al. (2021), Nat Hum Behav, Supplementary Table 11 (sex-specific AFB).
 # Karlsson Linner et al. (2019), Nat Genet, Supplementary Table 9.
 LITERATURE = [
-    ("neb_song_m", 0.366, 0.037),
     ("neb_song_f", 0.144, 0.038),
+    ("neb_song_m", 0.366, 0.037),
     ("afb_mills_f", -0.2508, 0.0261),
     ("afb_mills_m", -0.2911, 0.0670),
     ("afs_linner", -0.3323, 0.0318),
@@ -50,8 +56,12 @@ LITERATURE = [
 
 LABELS = {
     "en": {
-        "neb": "Number of children ever born",
-        "afb": "Age at first birth",
+        "neb": "Number of children, sexes combined",
+        "afb": "Age at first birth, sexes combined",
+        "neb_f": "Number of children, women",
+        "neb_m": "Number of children, men",
+        "afb_f": "Age at first birth, women",
+        "afb_m": "Age at first birth, men",
         "neb_song_m": "Number of children, men (Song and Zhang, 2024)",
         "neb_song_f": "Number of children, women (Song and Zhang, 2024)",
         "afb_mills_f": "Age at first birth, women (Mills et al., 2021)",
@@ -65,8 +75,12 @@ LABELS = {
         "dec": ".",
     },
     "es": {
-        "neb": "Número de hijos",
-        "afb": "Edad al primer hijo",
+        "neb": "Número de hijos, ambos sexos",
+        "afb": "Edad al primer hijo, ambos sexos",
+        "neb_f": "Número de hijos, mujeres",
+        "neb_m": "Número de hijos, hombres",
+        "afb_f": "Edad al primer hijo, mujeres",
+        "afb_m": "Edad al primer hijo, hombres",
         "neb_song_m": "Número de hijos, hombres (Song y Zhang, 2024)",
         "neb_song_f": "Número de hijos, mujeres (Song y Zhang, 2024)",
         "afb_mills_f": "Edad al primer hijo, mujeres (Mills et al., 2021)",
@@ -93,7 +107,7 @@ def plot(lang, out_dir):
 
     plt.rcParams.update({"font.family": "serif", "font.size": 9,
                          "mathtext.fontset": "dejavuserif"})
-    fig, ax = plt.subplots(figsize=(6.3, 3.9))
+    fig, ax = plt.subplots(figsize=(6.3, 5.3))
 
     # Rows from top to bottom: header, ours, gap, header, literature.
     rows = []

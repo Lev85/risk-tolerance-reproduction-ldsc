@@ -1,0 +1,53 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 3.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call: 
+./munge_sumstats.py \
+--sumstats AgeFirstBirth_Female.txt \
+--N 180286.0 \
+--out age_first_birth_female \
+--merge-alleles eur_w_ld_chr/w_hm3.snplist \
+--snp SNPID \
+--a1 A1 \
+--a2 A2 \
+--p Pvalue \
+--frq Freq_HapMap \
+--signed-sumstats Zscore,0 
+
+Interpreting column names as follows:
+SNPID:	Variant ID (e.g., rs number)
+A1:	Allele 1, interpreted as ref allele for signed sumstat.
+A2:	Allele 2, interpreted as non-ref allele for signed sumstat.
+Freq_HapMap:	Allele frequency
+Zscore:	Directional summary statistic as specified by --signed-sumstats.
+Pvalue:	p-Value
+
+Reading list of SNPs for allele merge from eur_w_ld_chr/w_hm3.snplist
+Read 1217311 SNPs for allele merge.
+Reading sumstats from AgeFirstBirth_Female.txt into memory 5000000 SNPs at a time.
+Read 2470136 SNPs from --sumstats file.
+Removed 1390910 SNPs not in --merge-alleles.
+Removed 3 SNPs with missing values.
+Removed 0 SNPs with INFO <= 0.9.
+Removed 20310 SNPs with MAF <= 0.01.
+Removed 0 SNPs with out-of-bounds p-values.
+Removed 0 variants that were not SNPs or were strand-ambiguous.
+1058913 SNPs remain.
+Removed 0 SNPs with duplicated rs numbers (1058913 SNPs remain).
+Using N = 180286.0
+Median value of SIGNED_SUMSTATS was -0.0020000001, which seems sensible.
+Removed 0 SNPs whose alleles did not match --merge-alleles (1058913 SNPs remain).
+Writing summary statistics for 1217311 SNPs (1058913 with nonmissing beta) to age_first_birth_female.sumstats.gz.
+
+Metadata:
+Mean chi^2 = 1.165
+Lambda GC = 1.138
+Max chi^2 = 43.779
+62 Genome-wide significant SNPs (some may have been removed by filtering).
+
+Conversion finished at Thu Nov 26 17:59:03 2026
+Total time elapsed: 27.31s
