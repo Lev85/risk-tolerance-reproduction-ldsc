@@ -1,4 +1,4 @@
-"""Forest plot of genetic correlations with risk tolerance (Figure 1 of the article).
+"""Forest plot of genetic correlations with risk tolerance (Figure 2 of the article, Discussion).
 
 Our two estimates are read from the logs written by run_genetic_correlation.sh,
 so the figure always matches the LDSC output. The previously published

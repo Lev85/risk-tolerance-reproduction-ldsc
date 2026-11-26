@@ -1,4 +1,4 @@
-"""Binned LD Score regression plot (appendix figure of the article).
+"""Binned LD Score regression plot (Figure 1 of the article, Results 3.1).
 
 For each trait, the SNPs used in the corresponding genetic-correlation analysis
 (risk tolerance and NEB: the risk x NEB pair; AFB: the risk x AFB pair) are
