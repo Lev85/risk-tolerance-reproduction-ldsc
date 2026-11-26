@@ -48,7 +48,7 @@ conda run -n figs python make_forest_plot.py OUTPUT_DIR  # Figure 2
 - `make_forest_plot.py` – forest plot of the two genetic correlations,
   read from the logs of step 4, next to previously published estimates
   (Karlsson Linnér et al., 2019, Supplementary Table 9; Mills et al., 2021,
-  Supplementary Table 11).
+  Supplementary Table 11; Song and Zhang, 2024).
 
 Each script writes an English and a Spanish version of its figure as PDF.
 

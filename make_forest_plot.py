@@ -35,9 +35,12 @@ OURS = [
 ]
 
 # Published estimates: key, rg, SE.
+# Song & Zhang (2024), Sci Adv 10:eadj6958, Results text (UK Biobank, by sex).
 # Mills et al. (2021), Nat Hum Behav, Supplementary Table 11 (sex-specific AFB).
 # Karlsson Linner et al. (2019), Nat Genet, Supplementary Table 9.
 LITERATURE = [
+    ("neb_song_m", 0.366, 0.037),
+    ("neb_song_f", 0.144, 0.038),
     ("afb_mills_f", -0.2508, 0.0261),
     ("afb_mills_m", -0.2911, 0.0670),
     ("afs_linner", -0.3323, 0.0318),
@@ -49,6 +52,8 @@ LABELS = {
     "en": {
         "neb": "Number of children ever born",
         "afb": "Age at first birth",
+        "neb_song_m": "Number of children, men (Song and Zhang, 2024)",
+        "neb_song_f": "Number of children, women (Song and Zhang, 2024)",
         "afb_mills_f": "Age at first birth, women (Mills et al., 2021)",
         "afb_mills_m": "Age at first birth, men (Mills et al., 2021)",
         "afs_linner": "Age at first sexual intercourse (Karlsson Linnér et al., 2019)",
@@ -62,6 +67,8 @@ LABELS = {
     "es": {
         "neb": "Número de hijos",
         "afb": "Edad al primer hijo",
+        "neb_song_m": "Número de hijos, hombres (Song y Zhang, 2024)",
+        "neb_song_f": "Número de hijos, mujeres (Song y Zhang, 2024)",
         "afb_mills_f": "Edad al primer hijo, mujeres (Mills et al., 2021)",
         "afb_mills_m": "Edad al primer hijo, hombres (Mills et al., 2021)",
         "afs_linner": "Edad en la primera relación sexual (Karlsson Linnér et al., 2019)",
@@ -86,7 +93,7 @@ def plot(lang, out_dir):
 
     plt.rcParams.update({"font.family": "serif", "font.size": 9,
                          "mathtext.fontset": "dejavuserif"})
-    fig, ax = plt.subplots(figsize=(6.3, 3.4))
+    fig, ax = plt.subplots(figsize=(6.3, 3.9))
 
     # Rows from top to bottom: header, ours, gap, header, literature.
     rows = []
