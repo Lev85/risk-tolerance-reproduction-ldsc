@@ -23,4 +23,4 @@ conda run -n ldsc39 pip install numpy pandas scipy bitarray
 # Sin -q, para que un fallo de descarga se vea en el log en vez de morir en silencio.
 [ -d eur_w_ld_chr ] || { wget https://zenodo.org/records/8182036/files/eur_w_ld_chr.tar.gz?download=1 -O eur_w_ld_chr.tar.gz && tar -xzf eur_w_ld_chr.tar.gz; }
 
-echo "Instalación de ldsc completa."
+echo "LDSC preparado: código descargado, entorno conda creado y LD scores de referencia descargados."
