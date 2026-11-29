@@ -26,15 +26,18 @@ uncompressed, in this directory:
    used by `munge_sumstats.py`.
 3. `munge_sumstats.sh` – runs `munge_sumstats.py` on each file.
 4. `run_genetic_correlation.sh` – runs `ldsc.py --rg` for each trait pair.
+5. `run_sex_specific.sh` – repeats steps 3 and 4 for the four sex-specific
+   NEB and AFB files, each paired with the sex-combined risk tolerance file
+   already processed in step 3 (optional; needs the four files listed below).
 
 The `.log` files are the LDSC outputs behind the results in the article.
 
-## Sex-specific analysis
+## Sex-specific files (step 5)
 
-`run_sex_specific.sh` repeats steps 3 and 4 with the NEB and AFB summary
-statistics estimated separately in women and in men, each paired with the
-sex-combined risk tolerance GWAS. It needs four more files from the same
-section of the SSGAC portal (Barban et al., 2016), uncompressed here:
+Step 5 uses the NEB and AFB summary statistics estimated separately in women
+and in men; the risk tolerance GWAS is available only for both sexes
+combined. It needs four more files from the same section of the SSGAC portal
+(Barban et al., 2016), uncompressed here:
 
 - `NumberChildrenEverBorn_Female.txt`
 - `NumberChildrenEverBorn_Male.txt`
@@ -63,7 +66,7 @@ conda run -n figs python make_forest_plot.py OUTPUT_DIR  # Figure 2
   LD scores from step 2, and reads the fitted intercepts and heritabilities
   from the logs of step 4. Only bin means are written to the figure.
 - `make_forest_plot.py` – forest plot of the genetic correlations, read
-  from the logs of step 4 and of the sex-specific analysis, next to previously published estimates
+  from the logs of steps 4 and 5, next to previously published estimates
   (Karlsson Linnér et al., 2019, Supplementary Table 9; Mills et al., 2021,
   Supplementary Table 11; Song and Zhang, 2024).
 
